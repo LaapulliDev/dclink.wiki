@@ -5,7 +5,9 @@
 3. Enable Server Member's Intent and Message Content Intent
 
 4. Create an Invite URL with the following settings and add the Bot to your self by opening it.
-![url](https://user-images.githubusercontent.com/32410361/176896235-e3b22688-ba93-4c03-a266-535c1d560e2b)
+
+![grafik](https://user-images.githubusercontent.com/32410361/176897711-7229ca04-236d-4641-905a-3ec79bf779fc.png)
+
 
 5. Create/Select a Category where the Bot creates the "trust" Channels and change the default permissions that @everyone can't see channels by default. Copy its ID and put it into the config.
 
