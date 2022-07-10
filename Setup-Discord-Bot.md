@@ -8,9 +8,6 @@
 
 ![grafik](https://user-images.githubusercontent.com/32410361/176897711-7229ca04-236d-4641-905a-3ec79bf779fc.png)
 
-
-5. Create/Select a Category where the Bot creates the "trust" Channels and change the default permissions that @everyone can't see channels by default. Copy its ID and put it into the config.
-
-6. Create/Select a Channel where the Bot should Post the Button to create a new "trust" Channel. Copy its ID and put it into the config.
+5. Create/Select a Channel where the Bot should post its message. Copy the Channel's ID and put it into the config.
 
 Done :)
