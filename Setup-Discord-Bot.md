@@ -4,7 +4,7 @@
 
 3. Enable Server Member's Intent and Message Content Intent
 
-4. Create an Invite URL with the following settings and add the Bot to your self by opening it.
+4. Create an Invite URL with the following settings and add the Bot to your server.
 
 ![grafik](https://user-images.githubusercontent.com/32410361/176897711-7229ca04-236d-4641-905a-3ec79bf779fc.png)
 
